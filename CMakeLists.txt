@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.16...4.4)
+cmake_minimum_required(VERSION 3.16...4.5)
 project(lfscan VERSION 0.1.0 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 23)
